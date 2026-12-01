@@ -18,7 +18,6 @@ MindCare AI is an educational proof of concept integrating psychology-informed i
 | 02 | [Project Report](2%20MindCare_AI_Project_Report.pdf) | PDF |
 | 03 | [Project Presentation](MindCare_AI_Presentation_jayabharti.pptx) | PowerPoint |
 
-Editable Word versions are also available in the repository.
 
 ## Sustainable Development Goals
 
