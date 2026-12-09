@@ -29,7 +29,7 @@ MindCare AI is an educational proof of concept integrating psychology-informed i
 | --- | --- |
 | Project synopsis | [PDF](1%20MindCare_AI_Synopsis.pdf) |
 | Project report | [PDF](2%20MindCare_AI_Project_Report.pdf) |
-| Project presentation | [PowerPoint](MindCare_AI_Presentation_jayabharti.pptx) |
+| Project presentation | [PowerPoint](MindCare_AI_Final_Evaluation_TNR.pptx) |
 | Raw dataset | [CSV](MindCare_AI_Raw_Synthetic_Data.csv) |
 | Cleaned dataset | [CSV](MindCare_AI_Cleaned_Synthetic_Data.csv) |
 | Data dictionary | [Markdown](DATA_DICTIONARY.md) |
