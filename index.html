@@ -37,6 +37,61 @@ main{max-width:1270px;padding:0 28px 46px}section{margin:28px 0 34px;scroll-marg
 @keyframes mc-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes mc-section{from{opacity:.65;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 @media print{.mc-visual{display:none!important}}
+
+/* Academic typography and alignment refinement */
+@media screen{
+body{font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,system-ui,sans-serif;font-size:16px;line-height:1.75;font-kerning:normal;-webkit-font-smoothing:antialiased}
+h1,h2,h3,nav strong{font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,system-ui,sans-serif;text-align:left;letter-spacing:-.025em;text-wrap:balance}
+.hero h1{font-weight:750;line-height:1.16;letter-spacing:-.038em;margin:18px 0 20px}
+.hero p{font-size:17px;line-height:1.8;margin:14px 0 20px}
+.hero p:first-of-type{max-width:65ch;text-align:justify;text-align-last:left;hyphens:auto;overflow-wrap:break-word}
+.hero p:nth-of-type(2){text-align:left;line-height:1.7}
+h2{line-height:1.25;font-weight:750;margin:6px 0 16px}
+h3{line-height:1.4;font-weight:700;margin:0 0 12px}
+main p{margin:12px 0 16px;font-size:16px;line-height:1.8;text-align:justify;text-align-last:left;hyphens:auto;overflow-wrap:break-word}
+main .notice,main li{font-size:15px;line-height:1.8;text-align:justify;text-align-last:left;hyphens:auto;overflow-wrap:break-word}
+main p[role="status"],main #copyStatus,main #demo p,main #dashboard>p:last-child{text-align:left}
+main .muted{color:#465a70}main small{font-size:13px;line-height:1.65}
+main .panel{padding:clamp(20px,3.2vw,36px)}
+main .grid{align-items:stretch;gap:18px}
+#dashboard .tile{display:flex;flex-direction:column;align-items:stretch}
+#dashboard .tile>h3{margin-bottom:8px}#dashboard .tile>small{margin-bottom:12px}
+#execution .tile,#documents .tile{display:flex;flex-direction:column;align-items:stretch;padding:24px}
+#execution .tile .step{align-self:flex-start}#execution .tile p{margin:0 0 16px;flex:1}
+#execution .tile>a{margin-top:auto;align-self:flex-start;font-weight:650}
+#documents .doc small{margin-top:auto;padding-top:8px}#documents .doc a{font-size:16px;line-height:1.5}
+.metric{display:flex;flex-direction:column;align-items:flex-start;min-height:150px}
+.metric small{font-size:13px;line-height:1.45;margin-bottom:8px}
+.metric b{margin-top:auto;line-height:1.25}
+.mc-quality div{display:flex;flex-direction:column;justify-content:center;text-align:center;min-height:100px}
+.mc-quality small{font-weight:600;line-height:1.45}
+.barrow{line-height:1.45;grid-template-columns:minmax(110px,145px) minmax(0,1fr) 55px;align-items:center}
+.barrow strong{text-align:right;white-space:nowrap}
+.filters label{font-size:14px;line-height:1.5}.filters select,.filters button{min-height:46px}
+.btn,button{font-family:inherit;font-weight:650;line-height:1.5}
+.mc-actions{align-items:stretch}.mc-actions>a,.mc-actions>button{display:inline-flex;justify-content:center;align-items:center;text-align:center;min-height:44px}
+.scroll th,.scroll td{vertical-align:middle;line-height:1.55;text-align:right;white-space:nowrap}
+.scroll th:first-child,.scroll td:first-child{text-align:left}
+.scroll thead th{font-weight:700}
+.mc-heat td,.mc-heat thead th:not(:first-child){text-align:center}
+textarea{font-family:inherit;font-size:14px;line-height:1.7;text-align:left}
+#research-lab ol{padding-left:24px}#research-lab li{padding-left:4px;margin-bottom:9px}
+footer{text-align:center;line-height:1.7}
+@media(max-width:640px){
+body{font-size:15px;line-height:1.7}
+main .panel{padding:16px}main p,main .notice,main li{font-size:15px;line-height:1.75;text-align:justify;text-align-last:left}
+.hero p{font-size:15px;line-height:1.75}
+h2{font-size:clamp(24px,6.3vw,30px)}h3{font-size:17px}
+main .grid{gap:12px}#execution .tile,#documents .tile{padding:17px}
+.metric{min-height:138px}.metric:last-child{min-height:118px}
+.metric small{font-size:12px}.metric b{font-size:25px}
+.barrow{grid-template-columns:minmax(88px,105px) minmax(0,1fr) 43px;gap:7px;font-size:13px}
+.scroll th,.scroll td{padding:9px;font-size:13px}
+.mc-quality div{min-height:90px}
+}
+@media(max-width:360px){main p,main li,main .notice,.hero p:first-of-type{text-align:left}}
+}
+@media print{body{font-family:Arial,sans-serif;line-height:1.5}#research-lab p,#research-lab li{text-align:justify;text-align-last:left}#research-lab h2,#research-lab h3{text-align:left}#research-lab th,#research-lab td{vertical-align:middle}}
 </style></head><body><header><nav aria-label="Main navigation"><strong>MindCare AI</strong><a href="#dashboard">Dashboard</a><a href="#insights">AI &amp; ML</a><a href="#research-lab">Research Lab</a><a href="#execution">Execution</a><a href="#documents">Documents</a><a href="#demo">Demo</a><a href="#ethics">Ethics</a></nav><div class="hero"><div class="mc-hero-copy"><div class="eyebrow">AICW Fellowship 2.0 • 2026 • Batch FB6</div><span class="mc-tag">Research edition · December 2026</span><h1>Understanding student well-being through responsible AI and data analytics.</h1><p>An educational proof of concept for academic workload, time pressure, sleep interference, support and coping preferences.</p><p><strong>Dr. Jaya Bharti</strong> · Department of Psychology<br>Acharya Narendra Dev Nagar Nigam Mahila Mahavidyalaya, Kanpur</p><a class="btn" href="#dashboard">Launch interactive dashboard</a><a class="btn secondary" href="#execution">View project execution</a></div><div class="mc-visual" aria-hidden="true"><svg class="mc-network" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="mc-core"><stop stop-color="#d6fdf2"/><stop offset="1" stop-color="#73cde2"/></radialGradient><linearGradient id="mc-ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c1a6ff"/><stop offset="1" stop-color="#5eead4"/></linearGradient></defs><circle cx="210" cy="210" r="174" fill="#b8d9ff" fill-opacity=".035" stroke="#c7e5ff" stroke-opacity=".18"/><circle cx="210" cy="210" r="137" fill="none" stroke="url(#mc-ring)" stroke-dasharray="4 9" stroke-opacity=".7"/><circle cx="210" cy="210" r="91" fill="#a0e2ef" fill-opacity=".08" stroke="#c1eaff" stroke-opacity=".25"/><g stroke="#c2e9ff" stroke-width="1.5" stroke-opacity=".55" fill="none"><path d="M210 210L210 64M210 210L355 145M210 210L330 325M210 210L90 325M210 210L65 145"/><path stroke-dasharray="4 7" d="M210 64L355 145 330 325 90 325 65 145Z"/></g><g class="mc-orbit"><circle cx="210" cy="73" r="6" fill="#8bf8e0"/><circle cx="210" cy="347" r="4" fill="#b7a7ff"/><circle cx="347" cy="210" r="5" fill="#ffd88d"/></g><g class="mc-core-pulse"><circle cx="210" cy="210" r="61" fill="#85e4ef" opacity=".12"/><circle cx="210" cy="210" r="50" fill="url(#mc-core)" stroke="#effff9" stroke-width="2"/><g stroke="#15435c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M209 196c-9-14-28-8-28 7 0 14 28 29 29 29 1 0 29-15 29-29 0-15-19-21-29-7Z"/><path d="M177 210h19l6-12 7 24 8-12h25"/></g></g><g font-family="system-ui,sans-serif" font-size="13" font-weight="700" text-anchor="middle"><g transform="translate(210 64)"><circle r="29" fill="#c3b5ff" stroke="#e9e2ff"/><path d="M-11 7V-3M0 7v-14M11 7v-20" stroke="#3f3572" stroke-width="4" stroke-linecap="round"/><text y="46" fill="#fff">Analytics</text></g><g transform="translate(355 145)"><circle r="29" fill="#f8c0d7" stroke="#ffe6ef"/><path d="M-11 7Q-20-10-4-12Q0-19 7-10Q22-10 12 8Q0 17-11 7Z" fill="none" stroke="#71375c" stroke-width="2.5"/><text y="46" fill="#fff">Psychology</text></g><g transform="translate(330 325)"><circle r="29" fill="#9ce8d8" stroke="#ddfff5"/><path d="M-12 10V-10h24v20ZM-6-16v6M6-16v6M-6 10v6M6 10v6M-18-5h6M-18 5h6M12-5h6M12 5h6" fill="none" stroke="#16675e" stroke-width="2.5"/><text y="46" fill="#fff">AI &amp; ML</text></g><g transform="translate(90 325)"><circle r="29" fill="#ffd8a0" stroke="#fff2d8"/><path d="M-14-10h28v21h-28zM-9-3h18M-9 3h12" fill="none" stroke="#80521a" stroke-width="2.5" stroke-linecap="round"/><text y="46" fill="#fff">Research</text></g><g transform="translate(65 145)"><circle r="29" fill="#a6d8ff" stroke="#e4f5ff"/><path d="M0-15 13-10V0Q12 11 0 16Q-12 11-13 0v-10Z M-6 0l5 5 8-10" fill="none" stroke="#285c8e" stroke-width="2.5" stroke-linejoin="round"/><text y="46" fill="#fff">Ethics</text></g></g><text x="210" y="286" text-anchor="middle" fill="#d8fff7" font-family="system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="2">WELL-BEING</text></svg><div class="mc-visual-caption"><span></span> Psychology · Data · Responsible AI</div></div></div></header>
 <main><section id="dashboard" class="panel"><div class="eyebrow" style="color:var(--teal)">01 / Live analytics</div><h2>Student well-being dashboard</h2><p class="muted">Select an academic year or stream to update all indicators, charts and the experimental ML demonstration.</p><div class="filters"><label>Study year<select id="year"><option>All</option><option>UG Year 1</option><option>UG Year 2</option><option>UG Year 3</option><option>PG</option></select></label><label>Study stream<select id="stream"><option>All</option><option>Arts</option><option>Science</option><option>Commerce</option></select></label><button id="reset" type="button">Reset filters</button></div><p id="status" role="status">Loading the synthetic dataset…</p><div id="metrics" class="metrics"></div><div class="grid"><div class="tile"><h3>Coping preferences</h3><small>Counts; bar length shows share of filtered records.</small><div id="coping"></div></div><div class="tile"><h3>Workload by study year</h3><small>Mean on a 1–5 demonstration scale.</small><div id="workload"></div></div></div><p><a href="MindCare_AI_Dashboard.html">Open original standalone dashboard ↗</a></p></section>
 <section id="insights" class="panel"><div class="eyebrow" style="color:var(--teal)">02 / Responsible AI</div><h2>Interactive insights and machine learning</h2><div class="notice">Fictional educational records only. No individual diagnosis, prediction, risk score or treatment recommendation. Patterns are not evidence about real students.</div><h3>Rule-based descriptive summary</h3><p id="summary" aria-live="polite">Loading…</p><h3>Experimental unsupervised ML — K-means</h3><p class="muted">Browser-based K-means groups the selected synthetic records by four equally weighted 1–5 indicators (Euclidean distance, up to three clusters, deterministic initialization, up to 50 iterations). Cluster labels are arbitrary and may change with filters. No clinical meaning or validation is claimed.</p><div class="scroll"><table><thead><tr><th>Cluster</th><th>Records</th><th>Workload</th><th>Time pressure</th><th>Sleep interference</th><th>Support</th></tr></thead><tbody id="clusters"></tbody></table></div><h3 style="margin-top:24px">Optional generative AI interpretation</h3><p>Copy the aggregate-only prompt into an AI assistant, then verify every claim against the dashboard. This site does not call an external AI service or send data automatically.</p><textarea id="prompt" readonly aria-label="Aggregate interpretation prompt"></textarea><button type="button" id="copy">Copy aggregate prompt</button> <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT ↗</a><p id="copyStatus" role="status"></p></section>
