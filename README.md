@@ -51,3 +51,17 @@ The new website includes a deterministic rule-based summary and exploratory K-me
 ## Sustainable Development Goals
 
 SDG 3 – Good Health and Well-being; SDG 4 – Quality Education.
+
+## Research edition — December 2026
+
+The [Interactive Research Analytics Lab](https://jayabhartikn18-csjmu.github.io/MindCare-AI-Student-Wellbeing/#research-lab) adds:
+
+- Filter-responsive descriptive statistics (N, mean, sample SD, median, minimum and maximum) for the four synthetic indicators.
+- Spearman rank-correlation matrix using average ranks for ties; undefined correlations are shown as a dash. No significance tests or population inference.
+- Study-year or study-stream group comparisons within the selected filters.
+- Aggregate-only CSV export and print/save-as-PDF report. No record IDs or row-level observations are included in these exports.
+- Data provenance and a future validation pathway.
+
+The December 2026 source audit independently reproduced the cleaned records using the documented cleaning rules: 125 raw records, 2 invalid exclusions, 3 duplicate exclusions and 120 retained records, in identical order to the cleaned CSV and the embedded dashboard records. Numerical checks covered sample SD, median, tied ranks, inverse rank correlation, constant-variable correlation and all 40 filter/grouping combinations. These are implementation checks, not evidence of clinical validity. Browser rendering and device-specific download/print behavior require end-user testing.
+
+No new AI API, login, personal-data collection, clinical prediction, or real-participant data were introduced. All calculations are local. The original fellowship documents, data files, videos, and standalone dashboard are unchanged. The new research edition extends the existing website rather than altering the original fellowship submission.
